@@ -1,0 +1,200 @@
+.section-1 {
+  padding: 80px 8%;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.section-1 .div-1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+.section-1 .div-2 {
+  max-width: 480px;
+}
+
+.section-1 .h2-1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 12px 0;
+}
+
+.section-1 .p-1 {
+  font-size: 16px;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.section-1 .div-3 {
+  display: flex;
+  gap: 15px;
+}
+
+.section-1 .button-1,
+.section-1 .button-2 {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.section-1 .button-1 {
+  background-color: #ff9a85;
+  color: #ffffff;
+}
+
+.section-1 .button-2 {
+  background-color: #ff5733;
+  color: #ffffff;
+}
+
+.section-1 .button-1:hover,
+.section-1 .button-2:hover {
+  opacity: 0.85;
+}
+
+.section-1 .div-4 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.section-1 .div-5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.section-1 .div-6 {
+  width: 100%;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.section-1 .img-1 {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.section-1 .span-1 {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  background-color: transparent;
+  border-radius: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111111;
+  margin-bottom: 8px;
+}
+
+.section-1 .h3-1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111111;
+  margin: 0 0 12px 0;
+}
+
+.section-1 .p-2 {
+  font-size: 14px;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0 0 24px 0;
+  max-width: 260px;
+}
+
+.section-1 .div-7 {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.section-1 .div-8 {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid #333333;
+  border-radius: 3px;
+  height: 46px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.section-1 .span-2 {
+  width: 48px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.section-1 .div-9 {
+  display: flex;
+  flex-direction: column;
+  border-left: 1.5px solid #333333;
+  height: 100%;
+  width: 44px;
+}
+
+.section-1 .button-3,
+.section-1 .button-4 {
+  width: 100%;
+  height: 50%;
+  background-color: #ffffff;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+}
+
+.section-1 .button-3 {
+  border-bottom: 1.5px solid #333333;
+}
+
+.section-1 .button-3:hover,
+.section-1 .button-4:hover {
+  background-color: #f5f5f5;
+}
+
+.section-1 .button-5 {
+  background-color: #ff5733;
+  border: none;
+  border-radius: 5px;
+  height: 46px;
+  padding: 0 28px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.section-1 .button-5:hover {
+  background-color: #e04826;
+}
+
+.section-1 .span-3 {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+}
